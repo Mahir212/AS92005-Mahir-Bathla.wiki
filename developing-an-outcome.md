@@ -15,3 +15,13 @@ i added a street road in it and two more buildings which makes street of ew York
 
 
 i added a street light a world clock and a new road for a new street. 
+
+
+
+
+
+<img width="721" height="476" alt="image" src="https://github.com/user-attachments/assets/e68f8110-6f14-471d-9dfe-c49d21cdcbb0" />
+
+
+
+I made a futuristic building looks like it is watching you and I am trying to write police department cause police always watches you, and I turned the white watch tower to yellow and added a wooden house. 
