@@ -1,1 +1,1 @@
-hello!
+my idea was to make a project of how much damage can a earthquake can do.
