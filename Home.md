@@ -1,1 +1,1 @@
-I am creating a city an fictional city or futuristic you can say.
+I did create a city which is facing an earthquake. the main purpose is to show how much damage is being caused by earthquake. (meant for kids) 
